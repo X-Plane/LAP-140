@@ -173,6 +173,14 @@ function Logic.new(api, cfg, Motion)
     local function get_alt() return L.owner and api.getf(AP .. "altitude_dial_ft") or own_alt end
     local function get_baro() return L.owner and api.getf(BARO) or own_baro end
     local function set_baro(v) if L.owner then api.setf(BARO, v) else own_baro = v end end
+    -- the altitude for the alerter. X-Plane works it out with its own preselector baro: with another autopilot type,
+    -- where that one is left alone, the difference to the unit's own setting is added (standard atmosphere)
+    local function press_ft(inhg) return 145442.16 * (math.max(inhg, 1) / 29.92126) ^ 0.190263 end
+    local function get_now_ft()
+        local ft = api.getf(AP .. "altitude_readout_preselector")
+        if not L.owner and api.has(BARO) then ft = ft + press_ft(own_baro) - press_ft(api.getf(BARO)) end
+        return ft
+    end
     local function get_vs() return round(api.getf(AP .. "vvi_dial_fpm"), cfg.vs_step_fpm) end
     local function set_vs(v)
         if L.owner then api.setf(AP .. "vvi_dial_fpm", clamp(v, cfg.vs_min_fpm, cfg.vs_max_fpm)) end
@@ -344,7 +352,7 @@ function Logic.new(api, cfg, Motion)
         end
         temp = nil                        -- turning the altitude knob brings the altitude back
         local step = cfg["alt_" .. which .. "_ft"]
-        local v = clamp(round(get_alt(), 100) + dir * step, 0, cfg.alt_max_ft)
+        local v = clamp(round(get_alt(), math.max(1, math.min(100, cfg.alt_inner_ft))) + dir * step, 0, cfg.alt_max_ft)
         if L.owner then api.setf(AP .. "altitude_dial_ft", v) else own_alt = v end
         -- PG 85: arms by itself. X-Plane may do that when the altitude is written, and altitude_arm toggles:
         -- look first, send it only if still needed (knob_arm)
@@ -488,7 +496,7 @@ function Logic.new(api, cfg, Motion)
     -- (left = more than 200 off again AFTER the altitude was reached, PG 85; not reached = back to near)
     local function alerter()
         local sel = get_alt()
-        local d = api.getf(AP .. "altitude_readout_preselector") - sel
+        local d = get_now_ft() - sel
         local a, al = math.abs(d), alert
         local at = a <= cfg.alert_reached_ft
         if al.sel ~= sel or al.zone == nil then              -- new altitude: start over, no flash, no sound

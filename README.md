@@ -112,10 +112,12 @@ For aircraft authors:
 
 1. Copy this folder to `<aircraft>/plugins/xlua/scripts/custom_device_KAP140/`. The folder needs that name.
 2. In Plane Maker, attach `3D/KAP140.obj`, `KAP140_screen.obj` and `KAP140_lens.obj` at the same position, in this order: the lens must be drawn after the screen. In the Miscellaneous Objects dialog, set the lighting of `KAP140_lens.obj` to glass, the same as the aircraft's own inside cockpit glass. Make `KAP140.obj` clickable.
-3. On the autopilot page, set the specific autopilot to **KAP 140 w/ alt presel**. With any other autopilot the unit only displays. Set the HNAV course to OBS if the aircraft has an HSI, or to HDG if it has a plain directional gyro.
+3. On the autopilot page, set the specific autopilot to **KAP 140 w/ alt presel**. With any other autopilot type the unit only displays. X-Plane has only one autopilot, so fit only one panel that commands it. Set the HNAV course to OBS if the aircraft has an HSI, or to HDG if it has a plain directional gyro.
 4. Load the aircraft. The only line of the unit in `Log.txt` should be `[KAP140] enabled` with a number; any other `[KAP140]` line reports a problem.
 
 Without an HSI, set the OBS to the course as well as the heading bug before you press NAV, APR or REV. Otherwise the aircraft can turn the wrong way.
+
+GPS was tried with X-Plane's GNS 530 and with our own GTN 750 and GNX 375 for X-Plane. Whether APR follows a glidepath, and when to press it, depends on the GPS: see With the GPS in [the manual](LAP140_Manual.pdf).
 
 Needs X-Plane 12 with the XPLM Panel Graphics API, and the xLua 2.0 runtime in the aircraft. Tested on X-Plane 12.5.0, Windows only, in one Cessna 172. There are no sounds: no disconnect tone and no altitude tone.
 
