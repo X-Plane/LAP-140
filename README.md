@@ -3,7 +3,7 @@
 
 <br>
 
-<p align="center"><img src="docs/gallery/hero.jpg" width="80%" alt="The LAP 140 in the cockpit in low sun"></p>
+<p align="center"><img src="docs/gallery/hero.jpg" width="80%" alt="The LAP 140 in low sun, with HDG, VS and ALT ARM on the display"></p>
 <p align="center">The Bendix/King KAP 140, rebuilt for X-Plane 12. Every picture of our unit here is taken in the sim.</p>
 
 <br>
@@ -26,8 +26,8 @@
 
 <br>
 
-<p align="center"><img src="docs/gallery/front.jpg" width="65%" alt="The LAP 140 seen straight from the front in the cockpit"></p>
-<p align="center">Straight from the front, in cockpit daylight.</p>
+<p align="center"><img src="docs/gallery/front.jpg" width="65%" alt="The LAP 140 seen straight from the front"></p>
+<p align="center">Straight from the front, by day.</p>
 
 <br>
 <br>
@@ -36,15 +36,15 @@
 
 <br>
 
-<p align="center"><img src="docs/gallery/scratches.jpg" width="65%" alt="Dust and fine scratches on the display window and the faceplate"></p>
-<p align="center">Dust on the window, fine scratches around it.</p>
+<p align="center"><img src="docs/gallery/scratches.jpg" width="65%" alt="Dust and fine scratches on the display window, seen from the side"></p>
+<p align="center">Dust and fine scratches on the window.</p>
 
 <br>
 
 <table align="center">
 <tr>
-<td width="50%"><img src="docs/gallery/knob.jpg" width="280" alt="The double altitude knob"></td>
-<td width="50%"><img src="docs/gallery/keys.jpg" width="280" alt="Keys with worn lettering"></td>
+<td width="50%"><img src="docs/gallery/knob.jpg" width="344" alt="The double altitude knob in low sun"></td>
+<td width="50%"><img src="docs/gallery/keys.jpg" width="306" alt="The UP, DN and ALT keys with worn lettering"></td>
 </tr>
 <tr>
 <td align="center">Knurling you can count.</td>
@@ -64,13 +64,13 @@
 
 <br>
 
-<p align="center"><img src="docs/gallery/segments.jpg" width="40%" alt="Lit and unlit display segments"></p>
-<p align="center">The unlit ones are real pieces in the model.</p>
+<p align="center"><img src="docs/gallery/segments.jpg" width="50%" alt="Close-up of the digits 8,500 on the display"></p>
+<p align="center">Up close, behind the dust on the window.</p>
 
 <br>
 
-<p align="center"><img src="docs/gallery/day_dusk_night.jpg" width="65%" alt="The same view by day, at dusk and at night"></p>
-<p align="center">It dims itself with the light around it.</p>
+<p align="center"><img src="docs/gallery/day_dusk_night.jpg" width="65%" alt="The LAP 140 from the front by day, at dusk and at night"></p>
+<p align="center">Day, dusk and night. The brightness follows the light around it.</p>
 
 <br>
 <br>
@@ -79,13 +79,13 @@
 
 <br>
 
-<p align="center"><img src="docs/gallery/preselect.gif" width="560" alt="Turning the knobs to a new altitude"></p>
-<p align="center">Autopilot on, dial the altitude: ARM lights by itself.</p>
+<p align="center"><img src="docs/gallery/preselect.gif" width="560" alt="The altitude on the display goes from 5,000 to 8,500 as the knobs turn"></p>
+<p align="center">Large knob for the thousands, small knob for the hundreds.</p>
 
 <br>
 
-<p align="center"><img src="docs/gallery/capture.gif" width="560" alt="The display during an altitude capture: ALT ARM goes out, ALT takes over"></p>
-<p align="center">At the altitude: ALT takes over, ARM goes out.</p>
+<p align="center"><img src="docs/gallery/capture.gif" width="560" alt="At night: VS with ALT ARM on the display, then ALT alone"></p>
+<p align="center">Close to the altitude, ALT takes over from VS and ARM goes out.</p>
 
 <br>
 <br>
